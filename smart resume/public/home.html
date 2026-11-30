@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home — ATS Resume Studio (8 Distinct Templates)</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    body {
+      background: radial-gradient(circle at top right, #eff6ff 0%, #f8fafc 45%, #f1f5f9 100%);
+      color: #0f172a;
+    }
+    .glass-nav {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #e2e8f0;
+      padding: 0.85rem 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: #0f172a;
+    }
+    .logo-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #2563eb, #0f172a);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+    .home-shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 3.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2.25rem;
+    }
+    .hero-panel {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #1d4ed8 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 2.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .hero-panel h1 {
+      margin: 0.4rem 0 0.6rem;
+      font-size: 1.95rem;
+      line-height: 1.2;
+    }
+    .hero-sub {
+      margin: 0;
+      color: #cbd5e1;
+      max-width: 580px;
+      font-size: 0.95rem;
+    }
+    .template-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 1.2rem;
+    }
+    .tpl-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .tpl-card:hover {
+      transform: translateY(-3px);
+      border-color: #93c5fd;
+      box-shadow: 0 12px 24px -10px rgba(15, 23, 42, 0.14);
+    }
+    .tpl-mockup {
+      background: #f1f5f9;
+      padding: 0.95rem;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .mini-sheet {
+      background: #ffffff;
+      border-radius: 4px;
+      padding: 0.8rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      line-height: 1.3;
+    }
+    .mini-bar {
+      height: 5px;
+      background: #e2e8f0;
+      border-radius: 3px;
+      margin-top: 4px;
+    }
+    .mini-bar.short { width: 60%; }
+    .mini-bar.med { width: 86%; }
+    .tpl-body {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      flex: 1;
+    }
+    .tpl-tag-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .tpl-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: #1d4ed8;
+      background: #eff6ff;
+      padding: 0.18rem 0.5rem;
+      border-radius: 999px;
+    }
+    .tpl-body h3 {
+      margin: 0;
+      font-size: 1.02rem;
+    }
+    .tpl-body p {
+      margin: 0;
+      font-size: 0.83rem;
+      color: #64748b;
+      flex: 1;
+    }
+    .tpl-actions {
+      margin-top: 0.4rem;
+      display: flex;
+    }
+    .tpl-actions .btn {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="glass-nav">
+    <a href="/home.html" class="brand-logo">
+      <span class="logo-mark">AR</span>
+      <div>
+        <strong style="font-size: 1rem; display: block;">ATS Resume Studio</strong>
+        <span style="font-size: 0.74rem; color: #64748b;">8 Distinct Single-Column Designs</span>
+      </div>
+    </a>
+    <div class="header-actions">
+      <span class="badge" id="user-badge">Guest Workspace</span>
+      <a href="/login.html" class="btn btn-secondary" id="auth-link">Profile</a>
+      <a href="/index.html" class="btn btn-primary">Open Editor</a>
+    </div>
+  </header>
+
+  <main class="home-shell">
+    <section class="hero-panel">
+      <div>
+        <span class="badge">8 Distinct Fonts &amp; Header Styles</span>
+        <h1 id="greeting">8 ATS-Safe Resume Templates</h1>
+        <p class="hero-sub">Each template pairs a distinct font family, header treatment, and section divider while keeping a single-column layout that ATS parsers read cleanly.</p>
+      </div>
+      <div class="header-actions">
+        <a href="/index.html?template=modern" class="btn btn-primary">Start Building</a>
+        <a href="/login.html" class="btn btn-secondary">Set Name</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="template-grid">
+        <article class="tpl-card">
+          <div class="tpl-mockup">
+            <div class="mini-sheet" style="font-family: Georgia, 'Times New Roman', serif;">
+              <div style="font-family: Georgia, 'Times New Roman', serif; text-align: center;">
+                <div style="font-weight: 700; font-size: 0.72rem;">AARAV SHARMA</div>
+                <div style="font-size: 0.56rem; color: #475569;">Consulting & Finance</div>
+              </div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-bottom: 1.5px solid #111827; padding-bottom: 3px; margin-bottom: 5px;">EXPERIENCE</div>
+              <div class="mini-bar med"></div>
+              <div class="mini-bar short"></div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-bottom: 1.5px solid #111827; padding-bottom: 3px; margin-bottom: 5px; margin-top: 5px;">SKILLS</div>
+              <div class="mini-bar med"></div>
+            </div>
+          </div>
+          <div class="tpl-body">
+            <div class="tpl-tag-row">
+              <span class="tpl-tag">Georgia Serif</span>
+              <span class="muted">Consulting & Finance</span>
+            </div>
+            <h3>Classic Corporate</h3>
+            <p>Centered name & contact block, Georgia serif font, crisp horizontal section rules.</p>
+            <div class="tpl-actions">
+              <a href="/index.html?template=classic" class="btn btn-primary">Use Classic Corporate</a>
+            </div>
+          </div>
+        </article>
+        <article class="tpl-card">
+          <div class="tpl-mockup">
+            <div class="mini-sheet" style="font-family: Calibri, 'Segoe UI', Arial, sans-serif;">
+              <div style="font-family: Calibri, 'Segoe UI', Arial, sans-serif; border-left: 3px solid #2563eb; padding-left: 6px;">
+                <div style="font-weight: 700; font-size: 0.72rem;">AARAV SHARMA</div>
+                <div style="font-size: 0.56rem; color: #475569;">Software & Product</div>
+              </div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-bottom: 1px solid #93c5fd; padding-bottom: 2px; margin-bottom: 5px;">EXPERIENCE</div>
+              <div class="mini-bar med"></div>
+              <div class="mini-bar short"></div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-bottom: 1px solid #93c5fd; padding-bottom: 2px; margin-bottom: 5px; margin-top: 5px;">SKILLS</div>
+              <div class="mini-bar med"></div>
+            </div>
+          </div>
+          <div class="tpl-body">
+            <div class="tpl-tag-row">
+              <span class="tpl-tag">Calibri Sans</span>
+              <span class="muted">Software & Product</span>
+            </div>
+            <h3>Modern Tech</h3>
+            <p>Left indigo accent bar, clean sans-serif body, subtle blue section underlines.</p>
+            <div class="tpl-actions">
+              <a href="/index.html?template=modern" class="btn btn-primary">Use Modern Tech</a>
+            </div>
+          </div>
+        </article>
+        <article class="tpl-card">
+          <div class="tpl-mockup">
+            <div class="mini-sheet" style="font-family: Arial, 'Helvetica Neue', sans-serif;">
+              <div style="font-family: Arial, 'Helvetica Neue', sans-serif; letter-spacing: 0.04em;">
+                <div style="font-weight: 700; font-size: 0.72rem;">AARAV SHARMA</div>
+                <div style="font-size: 0.56rem; color: #475569;">Leadership & Ops</div>
+              </div>
+              <div style="font-weight: 700; font-size: 0.58rem; background: #f1f5f9; padding: 2px 5px; margin-bottom: 5px;">EXPERIENCE</div>
+              <div class="mini-bar med"></div>
+              <div class="mini-bar short"></div>
+              <div style="font-weight: 700; font-size: 0.58rem; background: #f1f5f9; padding: 2px 5px; margin-bottom: 5px; margin-top: 5px;">SKILLS</div>
+              <div class="mini-bar med"></div>
+            </div>
+          </div>
+          <div class="tpl-body">
+            <div class="tpl-tag-row">
+              <span class="tpl-tag">Arial Clean</span>
+              <span class="muted">Leadership & Ops</span>
+            </div>
+            <h3>Minimal Executive</h3>
+            <p>Uppercase tracked name, soft shaded section bands, zero clutter.</p>
+            <div class="tpl-actions">
+              <a href="/index.html?template=minimal" class="btn btn-primary">Use Minimal Executive</a>
+            </div>
+          </div>
+        </article>
+        <article class="tpl-card">
+          <div class="tpl-mockup">
+            <div class="mini-sheet" style="font-family: Verdana, Arial, sans-serif;">
+              <div style="font-family: Verdana, Arial, sans-serif; font-size: 0.65rem; border-bottom: 2px solid #334155; padding-bottom: 3px;">
+                <div style="font-weight: 700; font-size: 0.72rem;">AARAV SHARMA</div>
+                <div style="font-size: 0.56rem; color: #475569;">Cloud & Enterprise</div>
+              </div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; padding: 2px 0; margin-bottom: 5px;">EXPERIENCE</div>
+              <div class="mini-bar med"></div>
+              <div class="mini-bar short"></div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; padding: 2px 0; margin-bottom: 5px; margin-top: 5px;">SKILLS</div>
+              <div class="mini-bar med"></div>
+            </div>
+          </div>
+          <div class="tpl-body">
+            <div class="tpl-tag-row">
+              <span class="tpl-tag">Verdana Crisp</span>
+              <span class="muted">Cloud & Enterprise</span>
+            </div>
+            <h3>Slate Gridline</h3>
+            <p>Structured Verdana typography with charcoal rules and clear date alignment.</p>
+            <div class="tpl-actions">
+              <a href="/index.html?template=slate" class="btn btn-primary">Use Slate Gridline</a>
+            </div>
+          </div>
+        </article>
+        <article class="tpl-card">
+          <div class="tpl-mockup">
+            <div class="mini-sheet" style="font-family: Garamond, Georgia, serif;">
+              <div style="font-family: Garamond, Georgia, serif; font-size: 0.74rem;">
+                <div style="font-weight: 700; font-size: 0.72rem;">AARAV SHARMA</div>
+                <div style="font-size: 0.56rem; color: #475569;">Research & Product</div>
+              </div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-bottom: 1px solid #6b7280; padding-bottom: 2px; margin-bottom: 5px;">EXPERIENCE</div>
+              <div class="mini-bar med"></div>
+              <div class="mini-bar short"></div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-bottom: 1px solid #6b7280; padding-bottom: 2px; margin-bottom: 5px; margin-top: 5px;">SKILLS</div>
+              <div class="mini-bar med"></div>
+            </div>
+          </div>
+          <div class="tpl-body">
+            <div class="tpl-tag-row">
+              <span class="tpl-tag">Garamond Classic</span>
+              <span class="muted">Research & Product</span>
+            </div>
+            <h3>Editorial Serif</h3>
+            <p>Book-style Garamond serif with refined title-case section headings and airy rhythm.</p>
+            <div class="tpl-actions">
+              <a href="/index.html?template=editorial" class="btn btn-primary">Use Editorial Serif</a>
+            </div>
+          </div>
+        </article>
+        <article class="tpl-card">
+          <div class="tpl-mockup">
+            <div class="mini-sheet" style="font-family: 'Segoe UI', Roboto, Arial, sans-serif;">
+              <div style="font-family: 'Segoe UI', Roboto, Arial, sans-serif;">
+                <div style="font-weight: 700; font-size: 0.72rem;">AARAV SHARMA</div>
+                <div style="font-size: 0.56rem; color: #475569;">UI & Design Systems</div>
+              </div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-left: 3px solid #0284c7; padding-left: 5px; margin-bottom: 5px;">EXPERIENCE</div>
+              <div class="mini-bar med"></div>
+              <div class="mini-bar short"></div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-left: 3px solid #0284c7; padding-left: 5px; margin-bottom: 5px; margin-top: 5px;">SKILLS</div>
+              <div class="mini-bar med"></div>
+            </div>
+          </div>
+          <div class="tpl-body">
+            <div class="tpl-tag-row">
+              <span class="tpl-tag">Segoe UI Light/Reg</span>
+              <span class="muted">UI & Design Systems</span>
+            </div>
+            <h3>Nordic Clean</h3>
+            <p>Calm sky-accented headers with generous spacing and balanced vertical flow.</p>
+            <div class="tpl-actions">
+              <a href="/index.html?template=nordic" class="btn btn-primary">Use Nordic Clean</a>
+            </div>
+          </div>
+        </article>
+        <article class="tpl-card">
+          <div class="tpl-mockup">
+            <div class="mini-sheet" style="font-family: Tahoma, Arial, sans-serif;">
+              <div style="font-family: Tahoma, Arial, sans-serif; font-size: 0.64rem; line-height: 1.22;">
+                <div style="font-weight: 700; font-size: 0.72rem;">AARAV SHARMA</div>
+                <div style="font-size: 0.56rem; color: #475569;">Backend & Data Eng</div>
+              </div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-bottom: 1px solid #374151; padding-bottom: 1px; margin-bottom: 4px;">EXPERIENCE</div>
+              <div class="mini-bar med"></div>
+              <div class="mini-bar short"></div>
+              <div style="font-weight: 700; font-size: 0.58rem; border-bottom: 1px solid #374151; padding-bottom: 1px; margin-bottom: 4px; margin-top: 5px;">SKILLS</div>
+              <div class="mini-bar med"></div>
+            </div>
+          </div>
+          <div class="tpl-body">
+            <div class="tpl-tag-row">
+              <span class="tpl-tag">Tahoma Dense</span>
+              <span class="muted">Backend & Data Eng</span>
+            </div>
+            <h3>Compact Technical</h3>
+            <p>Tighter vertical spacing with Tahoma font to fit dense technical impact cleanly.</p>
+            <div class="tpl-actions">
+              <a href="/index.html?template=compact" class="btn btn-primary">Use Compact Technical</a>
+            </div>
+          </div>
+        </article>
+        <article class="tpl-card">
+          <div class="tpl-mockup">
+            <div class="mini-sheet" style="font-family: 'Trebuchet MS', Arial, sans-serif;">
+              <div style="font-family: 'Trebuchet MS', Arial, sans-serif; border-bottom: 2.5px solid #0f172a; padding-bottom: 4px;">
+                <div style="font-weight: 700; font-size: 0.72rem;">AARAV SHARMA</div>
+                <div style="font-size: 0.56rem; color: #475569;">VP & Strategy Roles</div>
+              </div>
+              <div style="font-weight: 700; font-size: 0.58rem; background: #eff6ff; border-left: 3px solid #0f172a; padding: 2px 5px; margin-bottom: 5px;">EXPERIENCE</div>
+              <div class="mini-bar med"></div>
+              <div class="mini-bar short"></div>
+              <div style="font-weight: 700; font-size: 0.58rem; background: #eff6ff; border-left: 3px solid #0f172a; padding: 2px 5px; margin-bottom: 5px; margin-top: 5px;">SKILLS</div>
+              <div class="mini-bar med"></div>
+            </div>
+          </div>
+          <div class="tpl-body">
+            <div class="tpl-tag-row">
+              <span class="tpl-tag">Trebuchet Authority</span>
+              <span class="muted">VP & Strategy Roles</span>
+            </div>
+            <h3>Executive Split-Header</h3>
+            <p>Bold Trebuchet MS typography with a thick dark bottom rule and accented section headers.</p>
+            <div class="tpl-actions">
+              <a href="/index.html?template=executive" class="btn btn-primary">Use Executive Split-Header</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="/nav.js"></script>
+  <script>
+    if (window.ResumeNav) {
+      const session = window.ResumeNav.getSession();
+      if (session && session.name) {
+        document.getElementById("user-badge").textContent = session.name;
+        document.getElementById("greeting").textContent = `Welcome back, ${session.name}`;
+        document.getElementById("auth-link").textContent = "Edit Profile";
+      }
+    }
+  </script>
+</body>
+</html>
